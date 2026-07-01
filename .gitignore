@@ -1,0 +1,45 @@
+# ── Never ship: large source data ────────────────────────────────────────────
+data/preloaded_kaggle_50k.parquet
+
+# ── Never ship: SQLite DB ─────────────────────────────────────────────────────
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# ── Never ship: intermediate embedding caches ─────────────────────────────────
+data/embeddings.npy
+data/faiss_index.bin
+data/job_ids.npy
+data/jsearch_embeddings.npy
+data/jsearch_job_ids.npy
+
+# ── Python caches ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Environment ───────────────────────────────────────────────────────────────
+.env
+.venv/
+venv/
+env/
+
+# ── Streamlit dev ─────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Output scratch dir ────────────────────────────────────────────────────────
+outputs/
